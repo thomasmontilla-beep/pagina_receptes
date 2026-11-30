@@ -33,12 +33,31 @@ a{
 /**Inicio de pancarta**/
 
 .pancarta{
-    text-align: center;
+    background-image: url(https://picsum.photos/seed/picsum/1200/700);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 40rem;
 }
 
-.imagenfondo{
-    width: auto;
-    height: auto;
+.seccion-pancarta{
+    padding-left:5rem;
+    font-size: 5rem;
+}
+
+span{
+    font-size: 2rem;
+}
+
+.boton-pancarta{
+    border-style: solid;
+    border-width: 0.2rem;
+    border-color: #53356E;
+    border-radius: 2rem;
+    background-color: transparent;
+    width: 20rem;
+    font-size: 2rem;
 }
 
 .latestrecipes{
