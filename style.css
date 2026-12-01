@@ -60,17 +60,62 @@ span{
     font-size: 2rem;
 }
 
+/**Terminar pancarta**/
+/**Inicio articulos**/
+
+.menuinferior{
+    border-bottom:solid;
+    border-width: 2px;
+    padding: 1rem;
+}
+
+.articulossuperior{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h2 {
+    font-size: 2.5rem;
+    padding-top: 2.5rem;
+}
+
 .latestrecipes{
-    background-color: red;
     display: flex;
     padding: 10%;
-    gap: 10%;
+    gap: 2.5rem;
+    margin-bottom: 4rem;
 }
 
 article{
     width: 50%;
-    background-color: blueviolet;
+    background-color: #D0ABF7;
+    border-radius: 2rem;
 }
+
+.latestrecipes article img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    margin-bottom: 1.2rem;
+}
+
+.textoarticle{
+    margin: 1rem;
+}
+
+.boton-texto{
+    border-style: solid;
+    border-width: 0.2rem;
+    border-color: #53356E;
+    border-radius: 2rem;
+    background-color: transparent;
+    width: 15rem;
+    margin: 1rem;
+}
+
+/**final inicio articulo**/
+
+
 
 .MostpopularR{   
     background-color: red;
@@ -78,4 +123,35 @@ article{
     padding: 5%;
     gap: 5%;
     flex: 2;  /**encontrar la forma de que las columnas sean de dos**/
+}
+
+/**pantalla movil**/
+
+@media (max-width: 767px) {
+    header{
+    background-color: #D0ABF7;
+    display: flex;
+    padding-left:1rem;
+    padding-right:1rem;
+    border-bottom:solid;
+    border-width: 2px;
+    align-items: center;
+}
+
+.manusuperior{
+    display: none;
+}
+
+.logotipo{
+    width: 50%;
+}
+
+.latestrecipes {
+        flex-direction: column;
+
+}
+
+.ultimareceta {
+        width: 100%;
+    }
 }
