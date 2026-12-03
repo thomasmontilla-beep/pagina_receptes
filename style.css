@@ -82,12 +82,12 @@ h2 {
 .latestrecipes{
     display: flex;
     padding: 10%;
-    gap: 2.5rem;
-    margin-bottom: 4rem;
+    gap: 10rem;
+    margin-bottom: 1rem;
 }
 
 article{
-    width: 50%;
+    width: 60%;
     background-color: #D0ABF7;
     border-radius: 2rem;
 }
@@ -113,17 +113,92 @@ article{
     margin: 1rem;
 }
 
-/**final inicio articulo**/
-
-
-
-.MostpopularR{   
-    background-color: red;
-    display: flex;
-    padding: 5%;
-    gap: 5%;
-    flex: 2;  /**encontrar la forma de que las columnas sean de dos**/
+.suscribete{
+    background-color:#53356E;
+    color :white;
+    width: 80%;
+    margin: auto;
+    padding: 2rem;
+    border-radius: 2rem;
 }
+
+.h2Subs{
+    padding-top: 0;
+}
+
+/**final inicio articulo**/
+/**Inicio de most popular**/
+
+.articulosinferior{
+    max-width: 1200px; /**Para que no se deformen los articles en pantallas grandes**/
+    margin: 0 auto;
+}
+
+.MostpopularR{ 
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem; 
+}
+
+.Mostpopulartarjeta img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+}
+.Mostpopulartarjeta {
+    flex: 0 0 calc(50% - 1rem);
+    background-color: #f3eae6;
+}
+
+.info-tarjeta {
+    padding: 1.2rem 1.5rem 1.8rem;
+}
+
+.info-tarjeta .categoria {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: bold;
+    margin-bottom: 0.3rem;
+}
+
+.info-tarjeta h3 {
+    font-size: 1.25rem;
+    font-weight: 500;
+    margin: 0;
+}
+
+/**Final de most popular**/
+/**Autor**/
+.sobreautor{
+    background-color: #53356E;
+    padding: 4rem 1.5rem;
+}
+.author{
+    max-width: 950px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+}
+.imagenautor{
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+}
+
+.textoautor h4 {
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin-bottom: 0.2rem;
+}
+/**Footer**/
+footer{
+    background-color: #D0ABF7;
+    padding: 3rem 1.5rem;
+}
+
+
 
 /**pantalla movil**/
 
